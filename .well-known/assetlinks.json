@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mjfoundry.roset",
+      "sha256_cert_fingerprints": [
+        "B7:02:2C:AD:03:BC:60:E3:87:2C:5C:66:83:22:E3:F6:AD:70:CF:D0:F7:04:C6:E4:40:DA:FB:6C:5D:4C:52:18",
+        "B6:21:AC:58:00:4D:72:0A:A6:95:E3:FB:58:60:CA:3B:4A:F5:FF:A1:7A:C1:55:E9:3F:5F:EC:50:39:92:B2:30"
+      ]
+    }
+  }
+]
